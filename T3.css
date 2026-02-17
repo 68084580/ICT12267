@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Kanit', Verdana, Geneva, sans-serif;
+}
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-position: center;
+    background-size: cover;
+    padding: 10px 10%;
+    overflow: hidden;
+    position: relative;
+}
+
+nav{ 
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 150px;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.login-btn{
+    text-decoration: none;
+    color: #ffffff;
+    margin-right: 15px;
+    font-weight: 400;
+}
+
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+    color: #ffffff;
+    background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+    font-size: 14px;
+    border-radius: 50px;
+    border: none;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: linear-gradient(45deg, #3a7bd5, #00d2ff);
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(58, 123, 213, 0.4);
+}
+
+.content{
+    margin-top: 10%;
+    max-width: 600px;
+    padding: 40px;
+}
+
+.content h1{
+    font-size: 70px;
+    color: #00d2ff;
+}
+
+.content p{
+    margin: 15px 0 35px;
+    color: #f0f0f0;
+}
+
+.content .btn{
+    padding: 15px 80px;
+    font-size: 16px;
+}
+
+.Features-img{
+    width: 400px;
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    transform: translate(-50%,-50%);
+    background: transparent;
+}
+
+.anim{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.5s linear forwards;
+}
+
+@keyframes moveup{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
